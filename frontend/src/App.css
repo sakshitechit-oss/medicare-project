@@ -1,0 +1,150 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #183247;
+  background: #f7fbfd;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: white;
+}
+
+.navbar h2 {
+  color: #087f8c;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #183247;
+}
+
+.login-btn, .primary-btn {
+  border: none;
+  background: #087f8c;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 85px 10%;
+  background: #e9f7f8;
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.tag {
+  color: #087f8c;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #087f8c;
+}
+
+.hero p {
+  line-height: 1.8;
+  color: #617481;
+  margin-bottom: 25px;
+}
+
+.hero-image {
+  font-size: 150px;
+  background: white;
+  padding: 50px;
+  border-radius: 50%;
+}
+
+.services {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.services > p {
+  color: #71818b;
+  margin-bottom: 35px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px #dce9ed;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+  color: #087f8c;
+}
+
+.service-card p {
+  color: #71818b;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #183247;
+  color: white;
+}
+
+@media (max-width: 750px) {
+  .navbar, .nav-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 35px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
